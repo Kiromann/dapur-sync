@@ -1,8 +1,6 @@
 # DapurSync — Real-Time & Offline-First KDS / POS
 
-![CI Status](https://shields.io)
-![Tests](https://shields.io)
-![Offline Ready](https://shields.io)
+[![DapurSync CI](https://github.com/Kiromann/dapur-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/Kiromann/dapur-sync/actions/workflows/ci.yml)
 
 **DapurSync** is a **Kitchen Display System (KDS)** and **Point of Sale (POS)** simulator engineered for high-paced restaurant kitchen operations. It delivers sub-100ms real-time ticket synchronization via **WebSockets**, real-time stock alerts and webhook logs via **Server-Sent Events (SSE)**, and zero-downtime network resilience powered by **PWA & IndexedDB Offline Queues**.
 
