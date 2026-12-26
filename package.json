@@ -1,0 +1,24 @@
+{
+  "name": "dapur-sync",
+  "version": "1.0.0",
+  "description": "- **Frontend (React + Vite):** `http://localhost:5173`\r - **PocketBase (REST API + SSE + Admin UI):** `http://127.0.0.1:8090`\r - **WS Relay & Network Simulator (Node.js):** `http://localhost:8080`",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shadcndashboard/shadcndashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shadcndashboard/shadcndashboard/issues"
+  },
+  "homepage": "https://github.com/shadcndashboard/shadcndashboard#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

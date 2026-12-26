@@ -1,0 +1,26 @@
+# Dependencies & Build
+node_modules/
+dist/
+
+# PocketBase Runtime Data
+pb_data/
+pocketbase/pb_data/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# PocketBase Binary & Build Artifacts
+*.exe
+dev-dist/
+test-results/
+playwright-report/
