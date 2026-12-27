@@ -79,7 +79,7 @@ Ensure Docker Desktop is running, then launch the entire stack with a single com
 ```bash
 docker compose up --build
 ```
-* **Frontend KDS & POS:** `http://localhost:5173`
+* **Frontend KDS & POS:** `http://localhost:3000`
 * **PocketBase Admin UI:** `http://localhost:8090/_/`
 * **WS Relay & Healthcheck:** `http://localhost:8080`
 
