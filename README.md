@@ -117,4 +117,5 @@ This project features a two-tier automated test suite validating core synchroniz
 ## Documentation & Demo Evidence
 * **Architecture Decision Record:** Read the rationale behind the hybrid WebSocket + SSE transport strategy and offline conflict resolution in [docs/adr/001-realtime-and-offline-strategy.md](docs/adr/001-realtime-and-offline-strategy.md).
 * **Split-Screen Demo (Offline-to-Sync):**
+
 [![Watch DapurSync Demo](docs/assets/demo-thumbnail.png)](https://youtu.be/w-bq3W9Y_5Y)
